@@ -4,7 +4,7 @@ Lead Data Engineer. I build lakehouse data platforms and contribute to the open-
 
 **Data:** Apache Spark · Apache Iceberg · Trino · ClickHouse · Kafka · Airflow  
 **Engines:** Rust · Apache DataFusion · Apache Arrow  
-**AI-native workflow:** agents · MCP · skills · Claude Code
+
 
 #### Projects
 
